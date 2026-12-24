@@ -20,6 +20,7 @@ I’m currently working on University projects
 
 ## Links
 
+![Static Badge](https://img.shields.io/badge/portfolio-o?style=for-the-badge&labelColor=white&color=black&link=ali13yassin.dev)
 [![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali13yassin/)
 
 
